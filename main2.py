@@ -1,0 +1,14 @@
+total_noodles=25*3
+total_bottles=80*2
+total_biscuits=120 
+customer_money=500
+print(total_noodles)
+print(total_bottles)
+print(total_biscuits)
+print(customer_money)
+total_amount=total_biscuits+total_bottles+total_noodles
+print(total_amount)
+can_pay=customer_money>=total_amount
+remaining=(customer_money-total_amount)
+print("can_pay:",can_pay)
+print("remaining:",remaining)

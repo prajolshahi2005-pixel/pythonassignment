@@ -1,0 +1,14 @@
+python=75
+mathematics=65
+database=80
+networking=45
+total_mark=python+mathematics+database+networking
+print(total_mark)
+average=total_mark/4
+print(average)
+pass_status=average>=40
+print(average)
+python_check=python>=70
+print(python)
+networking_check=networking<50
+print(networking)
