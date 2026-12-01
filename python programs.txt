@@ -1,0 +1,167 @@
+stored_password='1234'
+stored_username='ram'
+username=input('enter the username')
+password=int(input("enter your password"))
+print("is username and password are correct?",\
+username == stored_password and password == stored_password)
+
+
+
+
+
+
+total_noodles=25*3
+total_bottles=80*2
+total_biscuits=120 
+customer_money=500
+print(total_noodles)
+print(total_bottles)
+print(total_biscuits)
+print(customer_money)
+total_amount=total_biscuits+total_bottles+total_noodles
+print(total_amount)
+can_pay=customer_money>=total_amount
+remaining=(customer_money-total_amount)
+print("can_pay:",can_pay)
+print("remaining:",remaining)
+
+
+python=75
+mathematics=65
+database=80
+networking=45
+total_mark=python+mathematics+database+networking
+print(total_mark)
+average=total_mark/4
+print(average)
+pass_status=average>=40
+print(average)
+python_check=python>=70
+print(python)
+networking_check=networking<50
+print(networking)
+
+
+
+
+
+
+chocolates=97
+students=12
+number0f_chocolates=chocolates/students
+print(number0f_chocolates)
+chocolates_remain=number0f_chocolates%students
+print(chocolates_remain)
+
+
+
+
+
+
+bill=5000
+is_member=True
+discount=bill >=5000
+print("eligible for the 10 discount:",discount)
+free_delivery=bill>2000
+print(free_delivery)
+membership=is_member
+print(is_member)
+any_benefits=discount or free_delivery or membership
+print(any_benefits)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+registered_users = ["ram", "sita", "hari", "gita"]
+username = input("Enter a new username: ")
+already_registered = username in registered_users
+available = username not in registered_user
+print("Username already registered:", already_registered)
+print("Username is available:", available)
+
+
+
+
+students=52
+capacity=3
+full_benches=students//capacity
+print(full_benches)
+leftover=students%capacity
+print(leftover)
+additional_students=(capacity-leftover)%capacity
+print(additional_students)
+
+
+
+
+
+
+
+
+
+momo_price=150
+momo_quantity=4
+pizza_price=400
+pizza_quantity=2
+coke_price=80
+coke_quantity=3
+momo_total=momo_price*momo_quantity
+pizza_total=pizza_price*pizza_quantity
+coke_total=coke_price*coke_quantity
+subtotal=momo_total+pizza_total+coke_total
+discount_eligible=subtotal>1000
+discount=(subtotal*10)/100
+discount= discount*discount_eligible
+after_discount=subtotal-discount
+vat=(after_discount*13)/100
+final_bill=after_discount+vat
+per_person=final_bill/3
+print("momo total:",momo_total)
+print("pizaa total:",pizza_total)
+print("coke total:",coke_total)
+print("subtotal:",subtotal)
+print("discount:",discount)
+print("amount after discount:",after_discount)
+print("vat:",vat)
+print("final bill:",final_bill)
+print("each person pays:"per_person)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
